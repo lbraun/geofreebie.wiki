@@ -1,0 +1,25 @@
+## Welcome!
+
+### Accessing the app
+
+You can download and install the app by visiting this link: https://drive.google.com/drive/folders/1zFsjrWMtRSnk7r_jEHgw6HhomXdN3PGK
+
+To get started using the app, sign up for account on the first screen.
+
+Wait for an administrator to approve your account-- it shouldn't take long!
+
+Fill out the consent form and answer the questions about yourself. This part is necessary for the study I am performing.
+
+You now have access to the app!
+
+### First steps
+
+To begin using the app, I recommend the following steps:
+
+1. Set up your profile and choose your settings.
+2. Browse the offers that other users have posted.
+3. Add your own offer.
+
+### Questions
+
+If you have any questions, just let me know: lucas.braun@wwu.de
