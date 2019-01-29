@@ -6,7 +6,7 @@ _Welcome to the Geofreebie Help Wiki!_
 _Hier kann man über die Regeln und die Verwendung der App lesen und schreiben._
 
 * [Erste Schritte (Deutsch)](https://github.com/lbraun/geofreebie/wiki/Erste-Schritte)
-* [Regeln (Deutsch)](https://github.com/lbraun/geofreebie/wiki/Regeln-(Deutsch))
+* [Regeln (Deutsch)](https://github.com/lbraun/geofreebie/wiki/Rules-(German))
 
 ### English
 
