@@ -4,13 +4,12 @@
 
 You can download and install the app by visiting this link: https://drive.google.com/drive/folders/1zFsjrWMtRSnk7r_jEHgw6HhomXdN3PGK
 
-To get started using the app, sign up for account on the first screen.
+To get started using the app:
 
-Wait for an administrator to approve your account-- it shouldn't take long!
-
-Fill out the consent form and answer the questions about yourself. This part is necessary for the study I am performing.
-
-You now have access to the app!
+1. Sign up for account on the first screen.
+1. Wait for an administrator to approve your account-- it shouldn't take long!
+1. Fill out the consent form and answer the questions about yourself. This part is necessary for the study I am performing.
+1. You now have access to the app!
 
 ### First steps
 
