@@ -4,13 +4,13 @@
 
 Du kannst die App herunterladen und installieren von diesem Link: https://drive.google.com/drive/folders/1zFsjrWMtRSnk7r_jEHgw6HhomXdN3PGK
 
-Um mit der App zu beginnen, melde dich auf dem ersten Bildschirm für ein Konto an.
+Um mit der App zu beginnen:
 
-Warte, bis ein Administrator dein Konto genehmigt hat - es sollte nicht lange dauern!
-
-Fülle das Einverständnisformular aus und beantworte die Fragen zu deiner Person. Dieser Teil ist für die von mir durchgeführte Studie erforderlich.
-
-Du hast jetzt Zugriff auf die App!
+1. Melde dich auf dem ersten Bildschirm für ein Konto an.
+1. Warte, bis ein Administrator dein Konto genehmigt hat - es sollte nicht lange dauern!
+1. Sobald du die Bestätigungs-E-Mail erhalten hast, melde dich ab und erneut mit deinem Konto an.
+1. Fülle das Einverständnisformular aus und beantworte die Fragen zu deiner Person. Dieser Teil ist für die von mir durchgeführte Studie erforderlich.
+1. Du hast jetzt Zugriff auf die App!
 
 ### Erste Schritte
 
