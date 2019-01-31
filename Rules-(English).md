@@ -1,4 +1,4 @@
-Glad you are here! Please respect the following rules:
+**Glad you are here! Please respect the following five rules:**
 
 1. Only post things that you want to give away for free.
 
