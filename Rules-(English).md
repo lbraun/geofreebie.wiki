@@ -10,4 +10,4 @@
 
 5. Be kind and respectful.
 
-**Note: You may be blocked from the app if you do not respect the community, its rules, and its members.**
+**Note:** You may be blocked from the app if you do not respect the community, its rules, and its members.
