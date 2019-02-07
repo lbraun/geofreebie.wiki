@@ -20,6 +20,18 @@ Um mit der App zu beginnen, empfehle ich dir die folgenden Schritte:
 5. Durchsuche die Angebote, die andere Benutzer gepostet haben.
 3. Füge dein eigenes Angebot hinzu. Man kann alles anbieten: Dinge, die man nicht mehr braucht, ein geteiltes Essen, eine Sprachstunde oder ein Gespräch über Kaffee.
 
+### Die Studie
+
+Als Teilnehmer der Studie soll man:
+1. Nach der Anmeldung 11 Fragen zu deiner Person und zu deinem sozialen Netzwerk antworten.
+2. Die App für zwei Wochen verwenden (versuche mindestens dreimal pro Woche die App zu öffnen).
+3. Am Ende der zwei Wochen 20 Fragen zu deinen Erfahrungen mit der App beantworten.
+
+Auch wenn der Teilnehmer nicht alle drei Schritte schafft, bekommt er am Ende der Studie 10 Euro als Belohnung.
+
+Mehr Infos hier:
+https://lbraun.github.io/geofreebie/consent_form_de.pdf
+
 ### Fragen
 
 Wenn du Fragen hast, bitte schreib mir:
