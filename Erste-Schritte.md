@@ -8,7 +8,7 @@ Um mit der App zu beginnen:
 
 1. Melde dich auf dem ersten Bildschirm für ein Konto an.
 1. Warte, bis ein Administrator dein Konto freischaltet - es sollte nicht lange dauern!
-1. Sobald du die Bestätigungs-E-Mail erhalten hast, melde dich ab und erneut mit deinem Konto an.
+1. Sobald du die Bestätigungs-Nachricht erhalten hast, melde dich ab und erneut mit deinem Konto an.
 1. Fülle das Einverständnisformular aus und beantworte die Fragen zu deiner Person. Dieser Teil ist für die von mir durchgeführte Studie erforderlich.
 1. Du hast jetzt Zugriff auf die App!
 
