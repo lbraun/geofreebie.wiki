@@ -18,9 +18,9 @@ Um mit der App zu beginnen, empfehle ich dir die folgenden Schritte:
 
 1. Richte dein Profil ein und wähle deine Einstellungen.
 5. Durchsuche die Angebote, die andere Benutzer gepostet haben.
-3. Füge dein eigenes Angebot hinzu.
+3. Füge dein eigenes Angebot hinzu. Man kann alles anbieten: Dinge, die man nicht mehr braucht, ein geteiltes Essen, eine Sprachstunde oder ein Gespräch über Kaffee.
 
 ### Fragen
 
-Wenn du Fragen hast, schreib mir!
+Wenn du Fragen hast, bitte schreib mir:
 lucas.braun@wwu.de
