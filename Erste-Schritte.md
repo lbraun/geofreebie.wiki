@@ -2,7 +2,7 @@
 
 ### Zugriff auf die App
 
-Du kannst die App herunterladen und installieren mit diesem Link: https://drive.google.com/drive/folders/1zFsjrWMtRSnk7r_jEHgw6HhomXdN3PGK
+Du kannst die App herunterladen und installieren mit diesem Link: https://play.google.com/store/apps/details?id=com.lbraun.geofreebie
 
 Um mit der App zu beginnen:
 
